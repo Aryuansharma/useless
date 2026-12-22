@@ -1,4 +1,4 @@
-# ☕ Sunny Side Café — Business Website
+# ☕ Sunny Side Café — Business Website created using HTML 
 
 A modern, responsive website concept for a neighborhood café and bakery, designed to showcase its menu, brand identity, customer experience, and essential business information.
 
